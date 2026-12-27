@@ -1029,3 +1029,15 @@ transform:scaleX(-1) rotate(15deg);
     transform: translate3d(0, 0, 0) translateZ(0);
   }
 }  */}
+
+/* Keep the brand mark at twice the primary navigation text size. */
+#topbar .logo {
+  width: auto;
+}
+
+#topbar .logo img {
+  width: auto;
+  height: 1.9rem;
+  max-width: 190px;
+  object-fit: contain;
+}
