@@ -1030,14 +1030,16 @@ transform:scaleX(-1) rotate(15deg);
   }
 }  */}
 
-/* Keep the brand mark at twice the primary navigation text size. */
+/* Keep the brand mark at twice the primary navigation text size without flex shrink. */
 #topbar .logo {
-  width: auto;
+  flex: 0 0 150px;
+  width: 150px;
 }
 
 #topbar .logo img {
-  width: auto;
+  display: block;
+  width: 150px;
   height: 1.9rem;
-  max-width: 190px;
   object-fit: contain;
+  object-position: left center;
 }
